@@ -25,4 +25,4 @@ if face_info['face_num'] >= 0:
         pipe.crop_image(args.image_path, crop_image_path, face_info['crop_bbox'])
         args.image_path = crop_image_path
     os.makedirs(os.path.dirname(args.output_path), exist_ok=True)
-    pipe.process(args.image_path, args.audio_path, args.output_path, min_resolution=512, inference_steps=25, dynamic_scale=args.dynamic_scale, keep_resolution=args.keep_resolution)
+    pipe.process(args.image_path, args.audio_path, args.output_path, min_resolution=512, inference_steps=15, dynamic_scale=args.dynamic_scale, keep_resolution=args.keep_resolution)
