@@ -18,7 +18,6 @@ args = parser.parse_args()
 
 face_info = pipe.preprocess(args.image_path, expand_ratio=0.5)
 print(face_info)
-print("args.crop:" + str(args.crop))
 if face_info['face_num'] >= 0:
     if args.crop:
         crop_image_path = args.image_path + '.crop.png'
